@@ -4,7 +4,7 @@
 
 <br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-mohamed--nabil.vercel.app-e8c37d?style=for-the-badge&logo=vercel&logoColor=02040a&labelColor=0a0f1a)](https://mohamed-nabil-portfolio-blond.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Website-e8c37d?style=for-the-badge&logo=vercel&logoColor=e8c37d&labelColor=0a0f1a)](https://mohamed-nabil-portfolio-blond.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohamed%20Nabil%20S-3b82f6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0f1a)](https://www.linkedin.com/in/mohamed-nabil-s-950104308)
 [![Location](https://img.shields.io/badge/Location-Namakkal%2C%20India-e8c37d?style=for-the-badge&logo=googlemaps&logoColor=e8c37d&labelColor=0a0f1a)](https://github.com/Mohamednabil292638)
 [![Open to Work](https://img.shields.io/badge/Status-Open%20to%20Opportunities-10b981?style=for-the-badge&labelColor=0a0f1a)](https://www.linkedin.com/in/mohamed-nabil-s-950104308)
@@ -55,7 +55,7 @@ I'm **Mohamed Nabil S**, an **AI & Data Science graduate** from **Sengunthar Eng
 <div align="center">
 
 [![GitHub Profile](https://img.shields.io/github/followers/Mohamednabil292638?style=flat-square&label=Followers&color=e8c37d&labelColor=0a0f1a)](https://github.com/Mohamednabil292638)
-[![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMohamednabil292638&query=%24.public_repos&style=flat-square&label=Public%20Repos&color=3b82f6&labelColor=0a0f1a)](https://github.com/Mohamednabil292638?tab=repositories)
+[![Active Repos](https://img.shields.io/badge/Active%20Repos-40-3b82f6?style=flat-square&labelColor=0a0f1a)](https://github.com/Mohamednabil292638?tab=repositories)
 
 Interested in software engineering, backend/microservices, full-stack, or applied AI roles.<br />
 Reach out via **[LinkedIn](https://www.linkedin.com/in/mohamed-nabil-s-950104308)** or explore my **[Portfolio](https://mohamed-nabil-portfolio-blond.vercel.app)**.
